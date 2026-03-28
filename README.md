@@ -88,6 +88,13 @@ uninstall.sh                         global uninstaller
 LICENSE                              MIT
 ```
 
+## Related workflow agents
+
+- [requirements-analyst](https://github.com/45ck/workflow-agents) - Turn discovery output into clean written artifacts
+- [software-architect](https://github.com/45ck/workflow-agents) - Write ADRs and structured architecture records
+- [qa-automation-engineer](https://github.com/45ck/workflow-agents) - Document test plans and traceability
+- [research-writer](https://github.com/45ck/workflow-agents) - Produce formal evidence-backed written outputs
+
 ## Related skill packs
 
 - [business-analysis-skills](https://github.com/45ck/business-analysis-skills) - Business analysis techniques, workflows, and quality checks
