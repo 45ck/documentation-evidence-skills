@@ -1,0 +1,131 @@
+{
+  "name": "documentation-evidence-pack",
+  "version": "0.1.0",
+  "type": "skill-pack",
+  "summary": "Structured documentation, evidence, traceability, decision logging, and evaluation artifact pack for Claude Code-style workflows.",
+  "recommended_order": [
+    "spec-writer",
+    "design-rationale-writer",
+    "test-plan-writer",
+    "test-case-table-builder",
+    "traceability-matrix-writer",
+    "bug-report-writer",
+    "decision-log-writer",
+    "architecture-record-writer",
+    "evaluation-report-writer",
+    "appendix-assembler",
+    "reference-integrity-checker"
+  ],
+  "skills": [
+    {
+      "id": "spec-writer",
+      "path": "skills/spec-writer/SKILL.md",
+      "purpose": "Write structured specifications that turn intent into concrete, reviewable engineering artifacts.",
+      "handoffs": [
+        "design-rationale-writer",
+        "traceability-matrix-writer",
+        "reference-integrity-checker"
+      ]
+    },
+    {
+      "id": "design-rationale-writer",
+      "path": "skills/design-rationale-writer/SKILL.md",
+      "purpose": "Document design decisions, alternatives, and tradeoffs so future changes have context.",
+      "handoffs": [
+        "architecture-record-writer",
+        "spec-writer",
+        "evaluation-report-writer"
+      ]
+    },
+    {
+      "id": "test-plan-writer",
+      "path": "skills/test-plan-writer/SKILL.md",
+      "purpose": "Produce practical test plans covering scope, objectives, environment, test levels, and exit criteria.",
+      "handoffs": [
+        "test-case-table-builder",
+        "traceability-matrix-writer",
+        "evaluation-report-writer"
+      ]
+    },
+    {
+      "id": "test-case-table-builder",
+      "path": "skills/test-case-table-builder/SKILL.md",
+      "purpose": "Generate test case tables with IDs, preconditions, inputs, expected results, and evidence hooks.",
+      "handoffs": [
+        "test-plan-writer",
+        "traceability-matrix-writer",
+        "bug-report-writer"
+      ]
+    },
+    {
+      "id": "traceability-matrix-writer",
+      "path": "skills/traceability-matrix-writer/SKILL.md",
+      "purpose": "Link requirements, design elements, tests, defects, and evidence into a usable traceability matrix.",
+      "handoffs": [
+        "spec-writer",
+        "test-plan-writer",
+        "evaluation-report-writer"
+      ]
+    },
+    {
+      "id": "bug-report-writer",
+      "path": "skills/bug-report-writer/SKILL.md",
+      "purpose": "Write precise, reproducible defect reports that improve triage and rework quality.",
+      "handoffs": [
+        "test-case-table-builder",
+        "evaluation-report-writer",
+        "appendix-assembler"
+      ]
+    },
+    {
+      "id": "decision-log-writer",
+      "path": "skills/decision-log-writer/SKILL.md",
+      "purpose": "Maintain concise decision logs capturing what changed, why, who decided, and follow-on actions.",
+      "handoffs": [
+        "design-rationale-writer",
+        "architecture-record-writer",
+        "appendix-assembler"
+      ]
+    },
+    {
+      "id": "architecture-record-writer",
+      "path": "skills/architecture-record-writer/SKILL.md",
+      "purpose": "Write ADR-style records for architectural choices, tradeoffs, consequences, and status.",
+      "handoffs": [
+        "design-rationale-writer",
+        "decision-log-writer",
+        "reference-integrity-checker"
+      ]
+    },
+    {
+      "id": "evaluation-report-writer",
+      "path": "skills/evaluation-report-writer/SKILL.md",
+      "purpose": "Summarize evaluation methods, evidence, findings, limitations, and recommendations in a formal report structure.",
+      "handoffs": [
+        "test-plan-writer",
+        "appendix-assembler",
+        "reference-integrity-checker"
+      ]
+    },
+    {
+      "id": "appendix-assembler",
+      "path": "skills/appendix-assembler/SKILL.md",
+      "purpose": "Assemble appendices, supporting evidence, code extracts, tables, and supplementary materials into a coherent package.",
+      "handoffs": [
+        "reference-integrity-checker",
+        "evaluation-report-writer",
+        "bug-report-writer"
+      ]
+    },
+    {
+      "id": "reference-integrity-checker",
+      "path": "skills/reference-integrity-checker/SKILL.md",
+      "purpose": "Check that citations, references, labels, figure/table mentions, and appendix links are complete and internally consistent.",
+      "handoffs": [
+        "appendix-assembler",
+        "evaluation-report-writer",
+        "spec-writer"
+      ]
+    }
+  ]
+}

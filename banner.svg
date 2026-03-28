@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title>documentation-evidence-skills banner</title>
+  <desc>Specifications, rationale, reports, traceability, plans, and evidence quality.</desc>
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#3f3f46" /><stop offset="50%" stop-color="#52525b" /><stop offset="100%" stop-color="#d4d4d8" /></linearGradient></defs>
+  <rect width="1200" height="360" rx="36" fill="url(#bg)" />
+  <circle cx="1080" cy="76" r="132" fill="#fff" opacity="0.08" />
+  <circle cx="110" cy="300" r="150" fill="#fff" opacity="0.06" />
+  <rect x="72" y="86" width="180" height="180" rx="28" fill="#ffffff18" stroke="#fff" stroke-opacity="0.22" />
+  <path d="M118 210h88" stroke="#fff" stroke-width="14" stroke-linecap="round" />
+  <path d="M118 176h66" stroke="#fff" stroke-width="14" stroke-linecap="round" />
+  <path d="M118 142h104" stroke="#fff" stroke-width="14" stroke-linecap="round" />
+  <circle cx="212" cy="176" r="18" fill="#fff" opacity="0.9" />
+  <text x="330" y="148" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">documentation-evidence-skills</text>
+  <text x="330" y="210" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="24">Specifications, rationale, reports, traceability, plans, and evidence quality</text>
+</svg>
